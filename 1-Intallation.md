@@ -11,3 +11,9 @@ Via the `pypi`:
 python -m pip install CEDApy
 ```
 
+Via the GitHub:
+
+```shell
+python -m pip install https://github.com/TerenceLiu98/CEDApy/archive/refs/heads/master.zip
+```
+
