@@ -1,6 +1,4 @@
-The module `macroecon` provides multiple API of getting macroeconomic indicator:
-
-[EU 19](https://fred.stlouisfed.org/release/tables?rid=205&eid=716195)
+The module `macroecon` provides multiple API of getting macroeconomic indicator ([EU 19](https://fred.stlouisfed.org/release/tables?rid=205&eid=716195)):
 
 ```python
 from CEDA.macroecon import eu
