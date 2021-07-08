@@ -32,4 +32,6 @@ gdc_daily = cn.gdc_daily()  # China gasoline, Diesel and Crude Oil
 cn_epu_monthly = cn.CN_EPU_Monthly() # Mainland China Economic Policy Uncertainty (monthly)
 cn_epu_daily = cn.CN_EPU_Daily() # Mainland China Economic Policy Uncertainty (daily)
 cn_policy_specific_epu = cn.Policy_Specific_EPU() # Mainland China Policy Specific EPU
+hk_epu = cn.CN_Hongkong_EPU() # CN Hongkong Economic Policy Uncertainty (monthly)
+macau_epu = cn.CN_macau_EPU() # CN Macau Economic Policy Uncertainty (monthly)
 ```
