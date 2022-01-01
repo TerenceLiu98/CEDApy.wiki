@@ -9,6 +9,7 @@ df = dukascopy(instrument = "btcusd",
                enddate = "2021-01-01",
                timeframe = "d1",
                pricetype = "bid",
+               utc = 0,
                volume = True,
                flat = True)
 ```
