@@ -14,6 +14,10 @@ df = dukascopy(instrument = "btcusd",
                flat = True)
 ```
 
+timeframe: h1, h4, d1, mn1 -> 1 hour, 4 hour, 1 day, 1 month; 
+
+*if you need "tick" or "minutes data"(1 min, 5 mins, 15 mins, 30 mins), please contact me*
+
 2. Marketwatch
 
 [Marketwatch](https://www.marketwatch.com/) is a website that provides financial information, business news, analysis, and stock market data. Alone with The Wall Street Journal and Barron's, it is a subsidiary of Dow Jones & Company, a property of News Corp.
